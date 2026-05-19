@@ -1,0 +1,15 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+
+# PyInstaller
+build/
+dist/
+*.spec
+
+# Compiled binary
+DeckBridgePcAgent.exe
+
+# JetBrains / Cursor
+.idea/
